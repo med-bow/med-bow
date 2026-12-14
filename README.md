@@ -8,7 +8,7 @@
 <tr>
 <details>
 <summary>
-　<img src="https://i.postimg.cc/fR299wYy/20260920-080934.gif" width="300" align="Right"> </summary>
+　 </summary>
 
 this is a wip im so lazy
 </details>
