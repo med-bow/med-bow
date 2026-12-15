@@ -21,7 +21,13 @@
 
 </p>   ilygs  .p  my bounds^W^
 
-   <img src="https://i.postimg.cc/DZVwkXhH/4212acf357bb8ff2e1f6bc13b47bf8ae.gif" width="360"/>   </p> </sup> <table><tr><th><details><summary> ⑅ ۪۪<img src="https://i.postimg.cc/GtrmQSvH/Untitled926-20261215171838.png " width=60>ㅤׂ </summary> 
+   <img src="https://i.postimg.cc/DZVwkXhH/4212acf357bb8ff2e1f6bc13b47bf8ae.gif" width="360"/>   </p> </sup> <table><tr><th><details><summary> ⑅ ۪۪<img src="https://i.postimg.cc/GtrmQSvH/Untitled926-20261215171838.png " width=60>ㅤׂ </summary>  </p>
+<a href="https://rentry.co/healingcutz"> main rentry </a> </p>
+<a href="https://rentry.co/emptytruth"> main rentry 2 </a> </p>
+<a href="https://guns.lol/medbow"> guns.lol </a>  </p>
+<a href="https://medbow.atabook.org/"> atabook </a> </p>
+<a href="https://rentry.co/seltzercokieswife"> direction</a> </p>
+<a href="https://pronouns.cc/@ClownpiercesDoll"> prns.cc</a> </p>
 </p>
 
 </a></details></th><th><details><summary> ۫·<img src="https://i.postimg.cc/Rh9ZRbwq/Untitled926-20261215171848.png" width=60>˚♡ </summary>  titles
@@ -52,7 +58,9 @@ online⠀+⠀prettiest layout </p>
 <br> 
 </p>
 
-</a></details></th><th><details><summary><img src="https://i.postimg.cc/HnHk2Pbn/Untitled926-20261215172011.png" width=80> ⑅ </summary>  hello
+</a></details></th><th><details><summary><img src="https://i.postimg.cc/HnHk2Pbn/Untitled926-20261215172011.png" width=80> ⑅ </summary>  </p>
+<a href="https://github.com/weepingliliesr"> main </a> </p>
+<a href="https://github.com/pierrotpartner"> spam flw acc </a> </p>
 <br> 
 </p>
 
