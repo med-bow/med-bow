@@ -1,7 +1,8 @@
 <table>
 <tr>
-<td> <img src="https://i.postimg.cc/JtChmWMn/Untitled920-20261214210034.png " width=360> <br> <img width="120" align=left src="https://i.postimg.cc/Fz79QBjX/Untitled920-20261214210039.png"/> <p align="right">  <br>  <details><summary>   <img src="https://i.postimg.cc/NFMVddVw/Untitled920-20261214211516.png" width="200"></a> </summary> <img src="https://i.postimg.cc/DZVwkXhH/4212acf357bb8ff2e1f6bc13b47bf8ae.gif" width="360"/> <br> </p> 𓎆𓎆  ˚̣̣̣ <img src="https://i.postimg.cc/pX8spS6D/Untitled920-20261215144000.png" width="50"/>    ׄ͜    <img src="https://i.postimg.cc/rFWfKHP1/Untitled920-20261215144627.png" width="50"/> </p> He <img src="https://i.postimg.cc/13TmzfVm/Untitled920-20261215152043.png" width="20"/> hym ⛨ it</p>
-  txt <img src="https://i.postimg.cc/fbWSQ3dX/Untitled920-20261215143522.png" width=160 align="right"/>  <br> 
+<td> <img src="https://i.postimg.cc/JtChmWMn/Untitled920-20261214210034.png " width=360> <br> <img width="120" align=left src="https://i.postimg.cc/Fz79QBjX/Untitled920-20261214210039.png"/> <p align="right">  <br>  <details><summary>   <img src="https://i.postimg.cc/NFMVddVw/Untitled920-20261214211516.png" width="200"></a> </summary> <img src="https://i.postimg.cc/DZVwkXhH/4212acf357bb8ff2e1f6bc13b47bf8ae.gif" width="360"/> <br> </p> ˚̣̣̣ <img src="https://i.postimg.cc/pX8spS6D/Untitled920-20261215144000.png" width="50"/> 　♡　𓈒 ׄ͜  　⎯⎯͟͟✿ <img src="https://i.postimg.cc/rFWfKHP1/Untitled920-20261215144627.png" width="50"/> </p> 𓏼 ݂۫  He <img src="https://i.postimg.cc/13TmzfVm/Untitled920-20261215152043.png" width="20"/> ᣟ݂。hym ̼ ⛨ ֺּׅ it</p>
+  <img src="https://i.postimg.cc/xTF8M5p3/Tumblr-l-505019852455474.gif" width="20"/> 𑂘թ  .. ֺ۪5𝞈6 ⑅ 548  ۪  ̫ <img src="https://i.postimg.cc/rFYsxjZ9/Tumblr-l-505195427741136.gif" width="20"/> </p> ﹙♡﹚  ⊹ <img src="https://i.postimg.cc/c45Cwhk3/Tumblr-l-507006374299924.gif" width="20"/> tჩᧉׄ⠀𑂘cჩᦢׅᥣ⍺𐑾 𓏏𓏏 </p>
+  <img src="https://i.postimg.cc/fbWSQ3dX/Untitled920-20261215143522.png" width=160 align="right"/>  <br> 
   <p align="center">  </details> </p> <br> <br> <img src="https://i.postimg.cc/PNnqhkTr/Untitled920-20261214210853.png" width=360>
 </td>
 </tr>
