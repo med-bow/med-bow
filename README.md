@@ -21,10 +21,34 @@
 
 </p>   ilygs  .p  my bounds^W^
 
-   <img src="https://i.postimg.cc/DZVwkXhH/4212acf357bb8ff2e1f6bc13b47bf8ae.gif" width="360"/>   </p> </sup> <table><tr><th><details><summary> ⑅ ۪۪<img src="https://i.postimg.cc/GtrmQSvH/Untitled926-20261215171838.png " width=60>ㅤׂ </summary> hello <br> 
+   <img src="https://i.postimg.cc/DZVwkXhH/4212acf357bb8ff2e1f6bc13b47bf8ae.gif" width="360"/>   </p> </sup> <table><tr><th><details><summary> ⑅ ۪۪<img src="https://i.postimg.cc/GtrmQSvH/Untitled926-20261215171838.png " width=60>ㅤׂ </summary> 
 </p>
 
-</a></details></th><th><details><summary> ۫·<img src="https://i.postimg.cc/Rh9ZRbwq/Untitled926-20261215171848.png" width=60>˚♡ </summary>  hello
+</a></details></th><th><details><summary> ۫·<img src="https://i.postimg.cc/Rh9ZRbwq/Untitled926-20261215171848.png" width=60>˚♡ </summary>  titles
+
+⠀all @weepinglilies
+</p>
+<a href="https://github.com/fans-town"> fans-town </a> 
+</p>  𓈒 ⠀medkits⠀phan ♡
+</p>
+<a href="https://github.com/ship-town"> ship-town </a> 
+</p>  𓈒 ⠀Medkit⠀soulbounder⠀+ </p>
+angel bow⠀x⠀medkit shipper♡ 
+</p>
+<a href="https://github.com/THE-TEMPIST"> THE-TEMPIST </a> 
+</p>  𓈒 ⠀popular⠀players⠀+</p>
+chronically online players⠀+</p>
+prettiest⠀github⠀♡
+</p>
+<a href="https://github.com/bug-town">bug-town </a> 
+</p>  𓈒 ⠀always⠀afk⠀/offtab⠀⠀+</p>
+⠀prettiest⠀skin⠀ever⠀+⠀</p>
+@weepinglilies⠀is⠀medkit
+</p>
+<a href="https://github.com/piddlesjet">piddlesjet</a> 
+</p>  𓈒 popular people⠀+⠀always</p>
+online⠀+⠀prettiest layout </p>
+⠀+⠀cuddle⠀bug!
 <br> 
 </p>
 
