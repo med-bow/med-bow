@@ -2,6 +2,8 @@
 <tr>
 <td> <img src="https://i.postimg.cc/JtChmWMn/Untitled920-20261214210034.png " width=360> <br> <img width="120" align=left src="https://i.postimg.cc/Fz79QBjX/Untitled920-20261214210039.png"/> <p align="right">  <br>  <details><summary>   <img src="https://i.postimg.cc/NFMVddVw/Untitled920-20261214211516.png" width="200"> </a> 
 
+<img src="https://i.postimg.cc/PNnqhkTr/Untitled920-20261214210853.png" width=360 > <br>
+
 
 </summary> <img src="https://i.postimg.cc/DZVwkXhH/4212acf357bb8ff2e1f6bc13b47bf8ae.gif" width="360"/> <br> 
 <img src="https://i.postimg.cc/fbWSQ3dX/Untitled920-20261215143522.png" width=160 align="right"/> </p> ˚̣̣̣ <img src="https://i.postimg.cc/pX8spS6D/Untitled920-20261215144000.png" width="30"/> 　♡　𓈒 ׄ͜  <img src="https://i.postimg.cc/rFWfKHP1/Untitled920-20261215144627.png" width="30"/> </p> ݂۫  He <img src="https://i.postimg.cc/13TmzfVm/Untitled920-20261215152043.png" width="20"/> ᣟ݂。hym ̼ ⛨ ֺּׅit</p>
@@ -13,17 +15,20 @@
 
 <a href="https://github.com/graveyardsea"> 𝑗⍺ղυֹׅ⍺𐑾ყ </a> <img src="https://i.postimg.cc/rFpzD3jQ/Tumblr-l-507004656808467.gif" width="20"/> <a href="https://github.com/lovingl3tters"> ꮶ⍺թᧉׄ𐑾ᧉׄꬶ݂𝝸ო݂ᧉׄ </a>
 
-<a href="https://github.com/DEBTHVERIFIED"> ղᦢׅt𑂘ᧉׄ𐑾݂𝝸ᦢׅυֹׅ𑂘ᦢׅ </a>　<a href="https://github.com/sapfies">ƒ݂𝝸ƒ݂𝝸ᧉׄ𑂘 </a>ㅤ<a href="https://github.com/SONNELLINOENTHUSIAST"> ო݂݂𝝸cჩ⍺ᧉׄᥣ 𝑗⍺᥊ׁׅ𑂘ᑯᦢׅղzׁׅ֬ *cᦢׅᦢׅᥣ* </a>  
-</p> these are the people i truly cherish  my boundz TwT
+<a href="https://github.com/DEBTHVERIFIED"> ղᦢׅt𑂘ᧉׄ𐑾݂𝝸ᦢׅυֹׅ𑂘ᦢׅ </a>　<a href="https://github.com/sapfies">ƒ݂𝝸ƒ݂𝝸ᧉׄ𑂘 </a>ㅤ<a href="https://github.com/SONNELLINOENTHUSIAST"> ო݂݂𝝸cჩ⍺ᧉׄᥣ 𝑗⍺᥊ׁׅ𑂘ᑯᦢׅղzׁׅ֬ *cᦢׅᦢׅᥣ* </a> 
+
+</p> <a href="https://rentry.co/dimwitgc">ᑯ݂𝝸ო݂wit 𑂘ϥυֹׅ⍺ᑯ </a> <img src="https://i.postimg.cc/c45CwhkR/Tumblr-l-505037515452446.gif" width="15"/>  <a href="https://discordid.netlify.app/?id=1255158684313718804s">ᥣ݂𝝸⍺ო݂ო݂^𝞈^</a>
+
+</p>   ilygs  .p  my bounds^W^
 
    <img src="https://i.postimg.cc/DZVwkXhH/4212acf357bb8ff2e1f6bc13b47bf8ae.gif" width="360"/>   </p> </sup> <table><tr><th><details><summary> ⑅ ۪۪<img src="https://i.postimg.cc/GtrmQSvH/Untitled926-20261215171838.png " width=60>ㅤׂ </summary> hello <br> 
 </p>
 
-</a></details></th><th><details><summary> ۫ ·<img src="https://i.postimg.cc/Rh9ZRbwq/Untitled926-20261215171848.png" width=60>"˚◞♡ </summary>  hello
+</a></details></th><th><details><summary> ۫·<img src="https://i.postimg.cc/Rh9ZRbwq/Untitled926-20261215171848.png" width=60>˚♡ </summary>  hello
 <br> 
 </p>
 
-</a></details></th><th><details><summary><img src="https://i.postimg.cc/Rh9ZRbwq/Untitled926-20261215171848.png" width=60> ⑅ </summary>  hello
+</a></details></th><th><details><summary><img src="https://i.postimg.cc/HnHk2Pbn/Untitled926-20261215172011.png" width=80> ⑅ </summary>  hello
 <br> 
 </p>
 
