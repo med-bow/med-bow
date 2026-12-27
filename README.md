@@ -13,11 +13,11 @@
    <img src="https://i.postimg.cc/DZVwkXhH/4212acf357bb8ff2e1f6bc13b47bf8ae.gif" width="360"/>  </p>
   <img src="https://i.postimg.cc/g0wL75Q6/Untitled926-20261215165131.png" width="150" align="left"> </summary>
 
-<a href="https://github.com/graveyardsea"> 𝑗⍺ղυֹׅ⍺𐑾ყ </a> <img src="https://i.postimg.cc/rFpzD3jQ/Tumblr-l-507004656808467.gif" width="20"/> <a href="https://github.com/lovingl3tters"> ꮶ⍺թᧉׄ𐑾ᧉׄꬶ݂𝝸ო݂ᧉׄ </a>
+</p> <a href="https://rentry.co/dimwitgc">ᑯ݂𝝸ო݂wit 𑂘ϥυֹׅ⍺ᑯ </a> <img src="https://i.postimg.cc/c45CwhkR/Tumblr-l-505037515452446.gif" width="15"/>  <a href="https://discordid.netlify.app/?id=1255158684313718804s">ᦢׅυֹׅ𐑾 Ꮄ⍺Ꮄ♡</a>
 
-<a href="https://github.com/DEBTHVERIFIED"> ղᦢׅt𑂘ᧉׄ𐑾݂𝝸ᦢׅυֹׅ𑂘ᦢׅ </a>　<a href="https://github.com/sapfies">ƒ݂𝝸ƒ݂𝝸ᧉׄ𑂘 </a>ㅤ<a href="https://github.com/SONNELLINOENTHUSIAST"> ო݂݂𝝸cჩ⍺ᧉׄᥣ 𝑗⍺᥊ׁׅ𑂘ᑯᦢׅղzׁׅ֬ *cᦢׅᦢׅᥣ* </a> 
+⠀    <a href="https://github.com/medd-kit">ᥣᦢׅო݂ᥣ</a> <img src="https://i.postimg.cc/rFpzD3jQ/Tumblr-l-507004656808467.gif" width="20"/>
 
-</p> <a href="https://rentry.co/dimwitgc">ᑯ݂𝝸ო݂wit 𑂘ϥυֹׅ⍺ᑯ </a> <img src="https://i.postimg.cc/c45CwhkR/Tumblr-l-505037515452446.gif" width="15"/>  <a href="https://discordid.netlify.app/?id=1255158684313718804s">ᥣ݂𝝸⍺ო݂ო݂^𝞈^</a>
+null⠀pav/mafi⠀don/mafi capo kent cole fleur
 
 </p>   ilygs  .p  my bounds^W^
 
