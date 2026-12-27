@@ -13,7 +13,7 @@
    <img src="https://i.postimg.cc/DZVwkXhH/4212acf357bb8ff2e1f6bc13b47bf8ae.gif" width="360"/>  </p>
   <img src="https://i.postimg.cc/g0wL75Q6/Untitled926-20261215165131.png" width="150" align="left"> </summary>
 
-</p> <a href="https://rentry.co/dimwitgc">ᑯ݂𝝸ო݂wit 𑂘ϥυֹׅ⍺ᑯ </a> <img src="https://i.postimg.cc/c45CwhkR/Tumblr-l-505037515452446.gif" width="15"/>  <a href="https://discordid.netlify.app/?id=1255158684313718804s">ᦢׅυֹׅ𐑾 Ꮄ⍺Ꮄ♡</a>
+</p> <a href="https://rentry.co/dimwitgc">ᑯ݂𝝸ო݂wit 𑂘ϥυֹׅ⍺ᑯ </a> <img src="https://i.postimg.cc/c45CwhkR/Tumblr-l-505037515452446.gif" width="15"/>  <a href="https://cameomeo.straw.page/">ᦢׅυֹׅ𐑾 Ꮄ⍺Ꮄ♡</a>
 
 ⠀    <a href="https://github.com/medd-kit">ᥣᦢׅო݂ᥣ</a> <img src="https://i.postimg.cc/rFpzD3jQ/Tumblr-l-507004656808467.gif" width="20"/>
 
@@ -28,6 +28,7 @@ null⠀pav/mafi⠀don/mafi capo kent cole fleur
 <a href="https://medbow.atabook.org/"> atabook </a> </p>
 <a href="https://rentry.co/seltzercokieswife"> direction</a> </p>
 <a href="https://pronouns.cc/@ClownpiercesDoll"> prns.cc</a> </p>
+<a href="https://discord.gg/MrCYuq8VE"> the frosty place </a> </p>
 </p>
 
 </a></details></th><th><details><summary> ۫·<img src="https://i.postimg.cc/Rh9ZRbwq/Untitled926-20261215171848.png" width=60>˚♡ </summary>  titles
