@@ -59,7 +59,7 @@ online⠀+⠀prettiest layout </p>
 </p>
 
 </a></details></th><th><details><summary><img src="https://i.postimg.cc/HnHk2Pbn/Untitled926-20261215172011.png" width=80> ⑅ </summary>  </p>
-<a href="https://github.com/weepingliliesr"> main </a> </p>
+<a href="https://github.com/weepinglilies"> main </a> </p>
 <a href="https://github.com/pierrotpartner"> spam flw acc </a> </p>
 <br> 
 </p>
